@@ -1,0 +1,218 @@
+Datasheet
+Seceon aiXDR takes a holistic approach to cyber security by
+gathering deep insights from endpoints, servers, network
+Single Pane of Glass
+devices, applications, IOT and security systems and applying
+user identity, threat intelligence and vulnerability assessment
+to establish threat profile, generate threat indicators, raise
+Rest assured with total
+essential alerts and offer remediation path – automated or
+protection against cyber security
+triaged. In essence, the solution ensures defense in-depth
+threats, exploits and attacks
+threat detection and response, relying on EDR, Network across your servers, endpoints
+Behavior, Advanced Correlation (SIEM), Network Traffic and applications in the Cloud,
+Analysis, UEBA (ML based) and SOAR for an All-In-One On-Premise, Edge (IIoT & IT-OT)
+experience that is organically and seamlessly fused together. and Remote Workplaces.
+Endpoint Security with agent-based and agentless
+technology for Windows, macOS and Linux OS
+Automation with ML &
+Behavior baselining with applied Machine Learning for
+AI for Accurate Detection
+users and entities based on host centric insights (services,
+processes, file access, telemetry etc) and network flows
+Data Exfiltration (breach), Insider Threat and DDoS Attack Reap the benefits of automation
+detection with network traffic pattern analysis
+through Machine Learning for
+Exhaustive reporting across several key areas - security, anomaly detection, and Artificial
+compliance, operations and investigation. Intelligence for Dynamic Threat
+Modeling (DTM) as accurate
+Rules based policy creation, enforcement and notification
+decisions are made around threat
+for appropriate action and governance.
+indicators and risks are mitigated
+before they turn into incidents.
+SIEM
+Securing Remote
+Endpoints
+A
+DTM Apprehend brute-force attacks
+T
+N
+/ on endpoints leading to
+D
+ML AI
+A Compromised Credentials or,
+B
+N VPN browsing through covertly
+aiXDR
+accessed torrent clients causing
+malware/webshell infestation,
+and ultimately protect your
+valued digital assets.
+Vulnerability
+AssessmentUse Cases and Threat Types Addressed by
+SeceonaiXDR
+MITRE ATT&CK Modelling
+Leverage MITRE ATT&CK Tactics,
+▪ Cyber Crime
+Techniques and Procedures to
+model actual intrusions and ▪ Insider Threat
+attacks, focusing on kill chain
+▪ Data Breach (Exfiltration)
+activities such as reconnaissance,
+▪ DDoS Attack
+beaconing, evasion, privilege
+Remote
+escalation, lateral movement and WoMrkopblailcee
+▪ Web Exploit
+User
+exfiltration.
+▪ Brute-Force Attack
+▪ Vulnerability Exploit
+Instantaneous Response
+▪ IoT-IIoT Security
+▪ DNS Protection
+Activate instant response to
+governance policy violations ▪ Endpoint Isolation
+through user defined controls and
+▪ Threat Containment
+initiate automated remediation to
+▪ Data Loss Prevention
+threats with high severity and
+confidence level, targeted at
+▪ Deep Threat Hunting
+business-critical assets.
+▪ File Integrity Monitoring
+▪ MITRE ATT&CK TTPs
+App Servers Active Dir VM Ware
+Exhaustive Visualization
+▪ Policy Enforcement
+& Reporting
+L2 Switch (Network, Database,
+Firewall
+Internet etc)
+Monitor your IT assets 24x7 with Laptop/Desktop Router
+myriads of behavioral attributes,
+prioritized statistics, performance
+indicators, drill-down datapoints
+and consolidated reports – visual
+and tabular – ensuring rapid Extended Coverage with SeceonaiXDR
+attack / breach detection,
+regulatory compliance, threat Amazon/AWS
+hunting, operational oversight and ➥ CloudWatch, CloudTrail, S3, RDS
+executive summary.
+Microsoft Azure Environment
+➥ Network Watcher, Azure AD, NSG,
+Government Cloud, Cloud App Security,
+M365/O365
+CYBERSECURITY SOLUTION FOR ALL
+Google Cloud
+1. Highly Scalable Solution for all types of ➥ StackDriver Flow Logs, Pub/Sub APIs, G Suite
+organization – Small Medium Business
+Other Cloud (IaaS / SaaS)
+to Large Enterprise
+➥ Oracle Cloud, Service Now, Slack
+2. Hosted On-Prem or Cloud with reduced
+Endpoints
+operational complexity for SOC Analysts
+➥ Windows, macOS, Linux Desktop
+3. Managed SOC / MDR option for MSSPs
+On-Premise Infrastructure
+to apply multi-layered cyber security
+➥ Servers: Windows, Linux, DNS, DHCP, FTP,
+solution through a Single Platform
+SMTP
+4. Flexibility to activate built-in options – ➥ Database: Oracle, MS-SQL, MySQL, Postgres
+Network Traffic Analyzer (IDS), ➥ Other: Network based Anomalies, 3rd Party
+Vulnerability Assessment Scanner and Security Tools, Vulnerability Scanners, IoT-IIoT
+Netflow Generator
+Devices, IT-OT SystemsPRODUCT FEATURES aiSIEM aiXDR
+Automated Threat Detection with Real-time Processing
+Cyber threats, attacks and compromise detection automated across physical and virtual hosts (On-Premise, Cloud and Hybrid)
+✓ ✓
+Threat Indicators (IoCs) with underlying evidence, frequency and contextual significance for both internal and external adversaries ✓ ✓
+Threats, alerts and events focused on hosts, users and entities (IP Address, Port, DNS, DHCP, Applications etc) ✓ ✓
+Dynamic Threat Models with preconfigured, self-adjusting rules sorting out actual "threats" among thousands of indicators ✓ ✓
+Threat detection across wide spectrum -known vectors/signatures, unknown vectors (Zero-Day) and advanced evasive techniques ✓ ✓
+Customized threat detection to capture policy violation and user, host or entity based activity tracking
+✓ ✓
+Suppress false alarms by flagging and notifying AI engine to adjust Dynamic Threat Model
+✓ ✓
+Automated and Semi-Automated Remediation
+Built-in automation to enforce instant remediation, eliminating human intervention and business disruption ✓ ✓
+Multi-pronged remediation -policy enforcement, isolating host and blocking user (credential) -through seamless integration with Firewall, NAC
+and IDS/IPS ✓ ✓
+One-click action to enforce rapid remediation within the context of an alert without the need to create playbooks ✓ ✓
+Advanced Correlation with Contextual Enrichment
+AI with Actionable Intelligence leading to alerts with appropriate severity and confidence level ✓ ✓
+Event correlation across various time slices, source and event type ✓ ✓
+Contextual enrichment with Threat Intelligence (70+ sources), geo-location, vulnerability scan data and historical information
+✓ ✓
+Network Behavior Anomaly Detection and Network Traffic Analysis
+Network protocol analysis with built-in Intrusion Detection System (IDS) ✓ ✓
+Detailed network traffic view across the network infrastructure ✓ ✓
+Domain Verification, Undesirable File Hash Detection, Keyword Matching and Information Leakage Detection (e.g Credit cards, PII) ✓ ✓
+User Entity Behavior Analytics
+Leverage Machine Learning algorithms to create models of user, host, application and network behavior ✓ ✓
+Profile user activities and capture suspicious behavior with unsupervised and semi-supervised Machine Learning
+✓ ✓
+Constantly improve ML prediction with historical data ✓ ✓
+Visualization, Alerts, Notification and Incident Management
+Dashboard with unified view of all events, threat indicators and alerts across the protected environment
+✓ ✓
+Graphical and tabular representation of network flows, events, alerts, trends, activities, asset interactions, application traffic and Windows/Linux
+services ✓ ✓
+Comprehensive interactive visual interface to drill down into threats related to affected sources and targets
+✓ ✓
+Alert notification to SOC Analysts via email and integration through interfaces such as OpenDXL and aiSIEM’s API functions
+✓ ✓
+REST API based queries into alerts, events, flows and Threat Indicators for 3rd Party Systems
+✓ ✓
+Integration with Service Desk/ ITSM platforms like Service Now, Jira, BMC Remedy etc for end-to-end Incident Management
+✓ ✓
+Threat Hunting and MITRE ATT&CK Framework
+Deeper analysis of Threat Indicators, with the ability to drill down into raw event data and/or network flow attributes
+✓ ✓
+Custom queries with Query Builder or syntax-based commands across a variety of attributes over flexible time periods
+✓ ✓
+Insights on adversarial tactics and techniques based on MITRE ATT&CK framework directly mapped with threat indicators ✓ ✓
+Log Collection, Retention and Forensics
+Structured and unstructured data collection (agentless) from raw log, syslog, network flows, scan data, security tools etc ✓ ✓
+Cloud infrastructure security feeds from Azure, AWS, GCP, Oracle, Azure AD, M365 /O365, G Suite ✓ ✓
+Logs and traffic from standardized lightweight *NIX or windows systems in SCADA/ICS environment and IoT devices ✓ ✓
+Log Archived optionally upto 7 years in On-prem, 3rd Party or Cloud (Amazon S3) storage
+✓ ✓
+Logs stored in raw form with original timestamp and audit data for chain-of-custody, regulatory compliance and forensic needs ✓ ✓
+Rapid Forensic analysis with filtered search and standard queries using Boolean operations
+✓ ✓
+Administration and Provisioning
+Centralized administration and provisioning with geographically dispersed deployment ✓ ✓
+Provisioning for Blacklisting (IP Address, URL, domain, country, application) and Trusted List (devices, domains, entities) ✓ ✓
+Auto-discovery of assets for classification, alert prioritization and remediation measures ✓ ✓
+On-Portal configuration for Azure, AWS and GCP ✓ ✓
+Custom network policies for control, tracking and alerting against violation ✓ ✓
+100+ connectors and parsers for event collection across applications, tools and databases ✓ ✓
+Data encryption for data at rest and in motion ✓ ✓
+Multi-factor user authentication ✓ ✓
+Continuous Compliance, Audit and Reporting
+Security Posture Report with executive dashboard ✓ ✓
+Regulatory Compliance Reports focused on NIST, PCI-DSS, HIPAA etc ✓ ✓
+Operations Related Reports with IP Flows, Asset Groups, Hosts, Applications etc ✓ ✓
+Investigation Oriented (FTP Activity, SMTP Activity, Remediation Report etc) ✓ ✓
+On-demand and scheduled reports delivered to users selectively ✓ ✓
+De-risking of remediation by tracking and reporting all actions for audit ✓ ✓
+Multi-tenancy
+Multi-tenant by design with logical separation of data, analytics, ML and AI rule-set ✓ ✓
+Visibility to data limited to users and access privileges within each tenant ✓ ✓
+EDR
+Gain deeper insights into processes, services, executables and files with lightweight EDR agents ✓
+Track endpoints (Windows, Linux and macOS) that are online versus offline ✓
+Detect malware footprint with advanced correlation of data gathered through pre-built rules running on endpoint agent ✓
+Contain threats by isolating affected endpoint, enforcing policy changes or stopping malicious processes
+✓
+FileIntegrityMonitoring
+Detect changes to privacy protected files and folders in high-value assets instrumented by any user ✓
+Detect changes to OS specific files instrumented by any user ✓
+Detect various operations on files -Create, Delete and Update ✓
+Contact Us : info@seceon.com, sales@seceon.com | P: +1 (978)-923-0040 | www.seceon.com

@@ -2,3 +2,4 @@ pypdf
 docx2txt
 pandas
 tqdm
+fitz 
