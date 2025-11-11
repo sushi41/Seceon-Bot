@@ -6,7 +6,7 @@ import pytesseract
 from tqdm import tqdm
 
 # --- Folder setup ---
-DATA_DIR = "data"
+DATA_DIR = "D:\other\Seceon-Bot\data"
 OUT_DIR = "processed"
 os.makedirs(OUT_DIR, exist_ok=True)
 
@@ -15,7 +15,7 @@ os.makedirs(OUT_DIR, exist_ok=True)
 # 1️⃣ Path to your local Poppler "bin" folder
 # If you extracted Poppler to: C:\poppler
 # then use:
-POPPLER_PATH = r"C:\poppler\Library\bin"
+POPPLER_PATH = r"C:\poppler\poppler-25.07.0\Library\bin"
 
 # OR, if you extracted it inside your project folder:
 # POPPLER_PATH = r"C:\Users\sushm\Desktop\Seceon Bot\poppler\Library\bin"

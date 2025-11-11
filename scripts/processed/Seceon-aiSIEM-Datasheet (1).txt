@@ -1,0 +1,184 @@
+Datasheet
+Seceon aiSIEM helps organizations visualize user activities,
+network traffic flows, anomalous behaviors and host-based
+Comprehensive Visibility
+suspicious processes through a single pane of glass while
+ensuring cyber threats, exploits and attacks are detected
+early and accurately with automated intelligence, advanced
+Uncover myriads of threat
+correlation and real-time analytics. The solution empowers
+vectors lurking inside auto-
+SOC analysts to respond to real alerts by cutting out the
+discovered hosts, network, cloud,
+noise and providing a simplified path to threat containment
+OT and IoT with 360° inference
+and risk mitigation.
+drawn from events, network
+traffic, packets, identities and
+Advanced event correlation (on-prem and cloud) and
+behavioral patterns.
+behavioral patterns with AI and Dynamic Threat Models
+Behavior baselining and profiling for anomaly detection
+leveraging Machine Learning techniques Mean Time to Identify
+and Respond
+Contextual enrichment with threat intelligence (70+
+sources), vulnerability assessment and historical data
+Considerably shorten Mean-
+Exhaustive reporting across several key areas - security,
+Time-To-Identify (MTTI) and
+compliance, operations and investigation
+Mean-Time-To-Response (MTTR)
+Rules based policy creation, enforcement and notification with automated threat detection
+for appropriate action and governance
+and remediation in real-time and
+near real-time through registered
+alerts, critical and major.
+Reduction in Operational
+Backlog and Human Error
+Significantly reduce operational
+backlog and human error with
+Dynamic Threat Models and
+Advanced Correlation
+orchestrated through Artificial
+Intelligence, avoiding weeks of
+custom correlation, tuning and
+human error.Array of Use Cases and Threat Vectors Addressed
+bySeceonaiSIEM
+▪ Cyber Crime
+Continuous Compliance
+Malware <> Ransomware <> Advanced Persistence
+Threats, Botnet Detection <> Trojan Activity
+Ensure compliance 24x7 through ▪ Insider Threat
+regulation focused audit and
+Malicious Insider <> Compromised Credentials <>
+reporting on PCI-DSS, HIPAA, Privilege Misuse <> Suspicious Login
+NIST, GDPR and more, in addition
+▪ DDoS
+to security posture, operations
+Application Layer <> Volumetric <> SYN-ACK
+and investigations reporting.
+Flooding <> Amplification Attacks
+▪ Web Exploits
+SQL Injection <> Cross-Site Scripting <> Local File
+Inclusion <> Directory Traversal <> Remote File
+Accuracy and Speed
+Execution <> Cross-Site Request Forgery
+▪ Brute-Force
+Gain edge over adversaries and
+Password Spraying <> Dictionary Attack <>
+hackers with real-time processing
+Credential Surfing
+of big/fast data at speed,
+▪ Other
+combined with behavioral
+Data/IP Exfiltration <> IoT/IIoT Cybersecurity <>
+anomalies and threat intelligence
+OT/ICS Cybersecurity
+to arrive at validated threat
+indicators.
+Suspicious
+New Process Process seen
+Process Detection
+Connection on New Host
+Scalability and Flexibility
+Malware Threat Detection
+Automated with AI based Dynamic Threat Model
+Harness the power of flexible
+deployment through on-premise,
+cloud or MSP hosted solution
+spanning multiple sites – data
+center and branch offices – with New Connection on Windows Exploit Evasion
+a Port by a Process
+multi-tenancy and data
+segregation at the core of
+KeyTechnologyComponentsof SeceonaiSIEM
+platform architecture.
+Control & Collections Engine (CCE)
+The CCE orchestrates collection of events and network
+flow data across assets deployed within the enterprise
+and cloud. It applies intelligent detection for
+System Requirements
+enrichment of structured and unstructured data before
+routing to the OTM core through a secure connection.
+CCE: Virtual or Physical Machine with 4 Core
+CPU, 4 GB RAM, 256 GB HDD, 1 GigE Network Analytics & Processing Engine (APE)
+Interface
+The APE forms the core of aiSIEM, processing high-
+volume high-velocity data in real-time, while feeding
+APE: Virtual or Physical Machine with 32
+Cores CPU, 128 GB DRAM, 2 TB NVMe SSD threat intelligence, behavioral anomalies, historical
+(30K/10K IOPS) context and vulnerability scan results to dynamic threat
+models running on AI and ML based engines.
+LTS: 40 TB HDD
+Long Term Storage (LTS)
+CCE can be deployed on-premise (ideally close to
+The LTS compresses, encrypts and stores log data – on-
+the main network switch) or in cloud. APE and LTS
+premise or cloud, for archival and compliance (upto 7
+are bundled together and hosted on-premise or in
+years). Forensic search can be conducted through
+cloud.
+simple queries and Boolean operations.Dashboard: Get a summary view of 7 Days
+Open/Close Status, Top Alerts by Threat
+Type, Top Users and Hosts with Critical &
+Major Alerts
+349,010,831
+Behavioral Analytics:Have a quick curated
+Events Analyzed
+understanding of your user behavior -
+ranging from Abnormal Logins and File
+Access to potential Insider Threat activity r
+e
+and Brute Force attack t 1/20
+t
+a
+M
+2,978,381
+t
+Alerts Analysis: Understand the nature of a
+h
+alerts and underlying threat indicators,
+t Threat Indicators
+including assets and users impacted. Drill s
+down further to look at the event or network t Detected
+r
+flow attributes (Source IP, Destination IP, e
+l
+Event Type, Timestamp, Process Name etc.) A
+y 1/5000
+l
+n
+O
+7
+Threat Hunting: Dive deeper into threat
+indicators across various sources -network,
+host, device and ML - and drill down into
+Critical &
+the actual event with rich contextual data
+(Event Type, Source, Host, Destination, User Major Alerts
+Nameetc) presented in easy-to-read format.
+MITRE ATT&CK: Get a consolidated view of
+Tactics and Techniques adopted by
+adversaries, mapped into sub-techniques
+and threat indicators - offering granular
+detailson underlyingevents
+Compliance Reporting & Audit: Stay
+current and stay informed with regulatory
+compliance check and balances all the time
+-PCI-DSS, HIPAA, NIST, GDPR etc - even as
+your business grows with users, assets and
+digital footprint
+Auto-Remediation: Define specific criteria
+for auto-remediation based on severity type,
+confidence level, security alert type and asset
+category, including action path (Firewall,
+NAC, EDR) and schedule, causing minimum
+disruption to business.
+Provisioning & Administration: Set up
+Policy Controls, Blacklist/ Whitelist,
+Application Constructs, Cloud Configuration,
+Asset Discovery, MFA, Encryption –through
+unified User Interface
+info@seceon.com, 238 Littleton Road Suite #206 Westford,
+sales@seceon.com MA 01886,USA
+www.seceon.com +1 (978)-923-0040

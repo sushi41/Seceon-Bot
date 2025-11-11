@@ -1,0 +1,314 @@
+[
+  {
+    "id": "doc1_chunk1",
+    "text": "Seceon aiSIEM-CGuard 2.0 Next-Generation Cloud Security & Incident Response Advacned Security for All Organizations CGuard 2.0 introduces a comprehensive Cloud Security Module Protect your client’s data, applications, systems that provides robust protection across all major public cloud and users. Reduce downtime and risks from today’s cyberthreats. providers, including Microsoft 365 (O365), Azure, AWS, and Google Cloud Platform (GCP). With advanced detection rules, true multi- rule correlation, and dynamic incident response actions, CGuard AI/ML Based Detection and Response 2.0 delivers an unparalleled security posture for modern cloud Benefit from security automation through Machine environments. Learning for anomaly detection and Artificial Intelligence. Stop threats and limit blast zon",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 1
+    }
+  },
+  {
+    "id": "doc1_chunk2",
+    "text": "nments. Learning for anomaly detection and Artificial Intelligence. Stop threats and limit blast zones before they turn into major incidents. Instant 24/7 Response Cloud Security Module Enable instant responses to governance policy violations through user-defined controls and initiate automated remediation to threats with high Detection Rules: Customizable, Scalable, and Built for Action severity and confidence level, targeted at business-critical assets. Custom Rule Definition: Create your own detection rules using raw telemetry data from O365, Azure, AWS, GCP, and No Agents & Single Pane of Glass more. Easily implement with your existing cloud 200+ Built-in Rules: Immediate protection from day one with administrator credentials and access the Seceon a comprehensive library of pre-defined",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 2
+    }
+  },
+  {
+    "id": "doc1_chunk3",
+    "text": "day one with administrator credentials and access the Seceon a comprehensive library of pre-defined detection rules. platform’s award winning UX. See and customize Full Rule Management: Seamlessly edit, disable, or create all of your threat alerts and automated response playbooks. new rules tailored to evolving or unique security needs.Advanced Query PPL: Leverage a Splunk or Linux-like piped PPL query syntax for advanced users to formulate granular rules. Optional Customization: Defining custom rules is entirely optional—out-of-the-box rules ensure you’re protected without additional configuration. Tenant-Aware Personalization: Use a single-tenant profile interface to personalize built-in rules based on factors like operating locations and executive risk exposure Key Capabilities Cloud S",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 3
+    }
+  },
+  {
+    "id": "doc1_chunk4",
+    "text": "rules based on factors like operating locations and executive risk exposure Key Capabilities Cloud Security Posture Management (CSPM): Detect and remediate misconfigurations and policy violations across AWS, Azure, and GCP environments with guided remediation and policy enforcement. Cloud-Native Application Protection Platform (CNAPP): Secure workloads from development to deployment, including Infrastructure as Code (IaC), containers, and serverless applications. Cloud Infrastructure Entitlement Management (CIEM): Identify and mitigate excessive permissions, enforce least- privilege access, and manage entitlements across multi-cloud environments. Container & Kubernetes Security: Monitor container and pod behavior, restrict unauthorized communications, and enforce security at the orchestrat",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 4
+    }
+  },
+  {
+    "id": "doc1_chunk5",
+    "text": "ainer and pod behavior, restrict unauthorized communications, and enforce security at the orchestration layer (Docker, Kubernetes). AI-Driven Threat Detection: Detect cloud-native attacks such as cryptojacking, privilege escalation, and data exfiltration using behavioral analytics, machine learning, and curated threat intelligence. Compliance & Risk Reporting: Map findings to regulatory and industry frameworks including ISO 27001, HIPAA, NIST, and PCI-DSS, with automated audit-ready reports and dashboards. Telemetry Sources CGuard 2.0 gathers security telemetry from: Cloud APIs – AWS Config, CloudTrail, Azure Monitor, GCP Security Command Center Container Engines – Docker, Kubernetes Infrastructure as Code – Terraform, CloudFormation, and other DevOps pipelines Identity and Access Manageme",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 5
+    }
+  },
+  {
+    "id": "doc1_chunk6",
+    "text": "ructure as Code – Terraform, CloudFormation, and other DevOps pipelines Identity and Access Management – Cloud IAM logs, login events, permission changes Applications – SaaS and cloud-native app telemetryIncident Response: Detection, Correlation, and Automated Action Incident Detection & Multi-Rule Correlation: A Key Differentiator Unlike many providers that restrict detection to individual rule triggers, CGuard 2.0 delivers multi-rule correlation—a true game-changer in threat detection. Custom Correlation Logic: Define incidents using custom logic that correlates signals across multiple rules, ensuring comprehensive detection of complex threats. Flexible Detection Windows: Configure sliding or jumping time windows to accurately capture threat behavior over diverse periods. Advanced Piped",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 6
+    }
+  },
+  {
+    "id": "doc1_chunk7",
+    "text": "or jumping time windows to accurately capture threat behavior over diverse periods. Advanced Piped PPL Query Syntax: Craft precise correlation conditions with a powerful query interface that supports Splunk/Linux-like piped syntax. Ease of Expression: Intuitively define multi-rule expressions to correlate and prioritize alerts from disparate telemetry sources. Flexible Scheduling: Configure automated correlation logic to run in real-time or on scheduled intervals as per operational requirements Incident Response Actions: Dynamic, Cloud-Aware, and Automated CGuard 2.0 not only detects threats but also provides a suite of automated response actions that are tailored to your cloud provider’s capabilities. Session Control Log out all active sessions Invalidate access and refresh tokens Termin",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 7
+    }
+  },
+  {
+    "id": "doc1_chunk8",
+    "text": "apabilities. Session Control Log out all active sessions Invalidate access and refresh tokens Terminate risky browser or mobile sessions Account Restrictions Block or suspend compromised user accounts Quarantine affected identities Immediately disable high-risk or privileged user access Credential Enforcement Force password resets Enforce Multi-Factor Authentication (MFA) Revoke OAuth or delegated app permissions Provider-Specific Enforcement Response actions are dynamically adapted to leverage the API and policy models unique to each cloud provider, ensuring effective and compliant actions. Orchestrated Playbooks Combine multiple response actions into automated playbooks triggered by an incident severity or specific rule matches, ensuring a rapid, coordinated responseBuilt on Seceon aiXDR",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 8
+    }
+  },
+  {
+    "id": "doc1_chunk9",
+    "text": "ident severity or specific rule matches, ensuring a rapid, coordinated responseBuilt on Seceon aiXDR Platform CGuard 2.0 leverages the full capabilities of the Seceon aiXDR platform, including: aiSIEM – Real-time threat correlation and analytics aiXDR-PMax – Telemetry fusion from endpoints to cloud aiSecurityScore360 – Posture scoring and continuous risk assessment aiSecurityBI360 – Security KPIs and executive dashboards aiBAS360 – Breach & Attack Simulation Supported Integrations CGuard 2.0 integrates seamlessly with: Cloud Platforms: AWS, Azure, GCP, Oracle Cloud Kubernetes Platforms: AKS, EKS, GKE, OpenShift Identity Providers: Okta, Azure AD, AWS IAM DevOps Tools: GitHub, GitLab, Jenkins, Terraform ITSM & SOAR: ServiceNow, Jira, Slack, Microsoft Teams Seceon Platforms: Native integrati",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 9
+    }
+  },
+  {
+    "id": "doc1_chunk10",
+    "text": ", Terraform ITSM & SOAR: ServiceNow, Jira, Slack, Microsoft Teams Seceon Platforms: Native integration with aiSIEM and aiXDR-PMax Ideal For Enterprises adopting multi-cloud or hybrid cloud strategies MSSPs seeking to offer Cloud MDR/XDR Organizations running containerized apps in production Compliance-heavy sectors: Healthcare, Finance, Government, Pharma Deployment Options SaaS (Seceon Cloud) Self-Hosted (Kubernetes-ready) Multi-Tenant for MSSPsSummary CGuard 2.0 sets a new standard in cloud security by offering: True Multi-Rule Correlation that detects complex and stealthy threats missed by single-rule approaches. Comprehensive Cloud Coverage across O365, Azure, AWS, and GCP. Zero-Configuration Onboarding with 200+ built-in detection rules. Dynamic, Automated Response Actions that are ta",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 10
+    }
+  },
+  {
+    "id": "doc1_chunk11",
+    "text": "ation Onboarding with 200+ built-in detection rules. Dynamic, Automated Response Actions that are tailored to your cloud environment, enabling rapid mitigation of threats. A Unified, Tenant-Aware Interface that empowers both novice and advanced security teams. CGuard 2.0 not only anticipates threats, it actively fights them with intelligent, integrated detection, correlation, and response mechanisms. Protect your cloud environment with a solution designed to tackle today’s advanced security challenges. About Seceon Seceon enables MSPs, MSSPs, and IT teams to reduce cyber threat risks and their security stack complexity while greatly improving their ability to detect and block threats, and breaches at scale. Seceon augments and automates MSP and MSSP security services with an AI and ML-powe",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 11
+    }
+  },
+  {
+    "id": "doc1_chunk12",
+    "text": "eaches at scale. Seceon augments and automates MSP and MSSP security services with an AI and ML-powered aiSIEM and aiXDR platform. It delivers gapless coverage by collecting telemetry from logs, identity management, networks, endpoints, clouds, and applications. It’s all enriched and analyzed in real-time with threat intelligence, AI and ML models built on behavioral analysis, and correlation engines to create reliable, transparent detections and alerts. Over 680 partners are reselling and/or running high-margin, efficient security services with automated cyber threat remediation and continuous compliance for over 9,000 clients. Learn more about Seceon aiSIEM-CGuard 2.0 www.seceon.com/contact-us/ Schedule a Demo © 2025 Seceon Inc. All rights reserved. aiSIEM, aiXDR, aiMSSP are trademarks a",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 12
+    }
+  },
+  {
+    "id": "doc1_chunk13",
+    "text": "t-us/ Schedule a Demo © 2025 Seceon Inc. All rights reserved. aiSIEM, aiXDR, aiMSSP are trademarks and registered trademarks of Seceon Inc. in the United States and other countries. All other brand names, product names, or trademarks belong to their respective owners.",
+    "meta": {
+      "source": "Seceon-aiSIEM-CGuard-2.0-Datasheet-1.txt",
+      "chunk_no": 13
+    }
+  },
+  {
+    "id": "doc2_chunk1",
+    "text": "Datasheet Seceon aiSIEM helps organizations visualize user activities, network traffic flows, anomalous behaviors and host-based Comprehensive Visibility suspicious processes through a single pane of glass while ensuring cyber threats, exploits and attacks are detected early and accurately with automated intelligence, advanced Uncover myriads of threat correlation and real-time analytics. The solution empowers vectors lurking inside auto- SOC analysts to respond to real alerts by cutting out the discovered hosts, network, cloud, noise and providing a simplified path to threat containment OT and IoT with 360° inference and risk mitigation. drawn from events, network traffic, packets, identities and Advanced event correlation (on-prem and cloud) and behavioral patterns. behavioral patterns w",
+    "meta": {
+      "source": "Seceon-aiSIEM-Datasheet (1).txt",
+      "chunk_no": 1
+    }
+  },
+  {
+    "id": "doc2_chunk2",
+    "text": "es and Advanced event correlation (on-prem and cloud) and behavioral patterns. behavioral patterns with AI and Dynamic Threat Models Behavior baselining and profiling for anomaly detection leveraging Machine Learning techniques Mean Time to Identify and Respond Contextual enrichment with threat intelligence (70+ sources), vulnerability assessment and historical data Considerably shorten Mean- Exhaustive reporting across several key areas - security, Time-To-Identify (MTTI) and compliance, operations and investigation Mean-Time-To-Response (MTTR) Rules based policy creation, enforcement and notification with automated threat detection for appropriate action and governance and remediation in real-time and near real-time through registered alerts, critical and major. Reduction in Operational",
+    "meta": {
+      "source": "Seceon-aiSIEM-Datasheet (1).txt",
+      "chunk_no": 2
+    }
+  },
+  {
+    "id": "doc2_chunk3",
+    "text": "eal-time and near real-time through registered alerts, critical and major. Reduction in Operational Backlog and Human Error Significantly reduce operational backlog and human error with Dynamic Threat Models and Advanced Correlation orchestrated through Artificial Intelligence, avoiding weeks of custom correlation, tuning and human error.Array of Use Cases and Threat Vectors Addressed bySeceonaiSIEM ▪ Cyber Crime Continuous Compliance Malware <> Ransomware <> Advanced Persistence Threats, Botnet Detection <> Trojan Activity Ensure compliance 24x7 through ▪ Insider Threat regulation focused audit and Malicious Insider <> Compromised Credentials <> reporting on PCI-DSS, HIPAA, Privilege Misuse <> Suspicious Login NIST, GDPR and more, in addition ▪ DDoS to security posture, operations Applica",
+    "meta": {
+      "source": "Seceon-aiSIEM-Datasheet (1).txt",
+      "chunk_no": 3
+    }
+  },
+  {
+    "id": "doc2_chunk4",
+    "text": "<> Suspicious Login NIST, GDPR and more, in addition ▪ DDoS to security posture, operations Application Layer <> Volumetric <> SYN-ACK and investigations reporting. Flooding <> Amplification Attacks ▪ Web Exploits SQL Injection <> Cross-Site Scripting <> Local File Inclusion <> Directory Traversal <> Remote File Accuracy and Speed Execution <> Cross-Site Request Forgery ▪ Brute-Force Gain edge over adversaries and Password Spraying <> Dictionary Attack <> hackers with real-time processing Credential Surfing of big/fast data at speed, ▪ Other combined with behavioral Data/IP Exfiltration <> IoT/IIoT Cybersecurity <> anomalies and threat intelligence OT/ICS Cybersecurity to arrive at validated threat indicators. Suspicious New Process Process seen Process Detection Connection on New Host Sc",
+    "meta": {
+      "source": "Seceon-aiSIEM-Datasheet (1).txt",
+      "chunk_no": 4
+    }
+  },
+  {
+    "id": "doc2_chunk5",
+    "text": "d threat indicators. Suspicious New Process Process seen Process Detection Connection on New Host Scalability and Flexibility Malware Threat Detection Automated with AI based Dynamic Threat Model Harness the power of flexible deployment through on-premise, cloud or MSP hosted solution spanning multiple sites – data center and branch offices – with New Connection on Windows Exploit Evasion a Port by a Process multi-tenancy and data segregation at the core of KeyTechnologyComponentsof SeceonaiSIEM platform architecture. Control & Collections Engine (CCE) The CCE orchestrates collection of events and network flow data across assets deployed within the enterprise and cloud. It applies intelligent detection for System Requirements enrichment of structured and unstructured data before routing to",
+    "meta": {
+      "source": "Seceon-aiSIEM-Datasheet (1).txt",
+      "chunk_no": 5
+    }
+  },
+  {
+    "id": "doc2_chunk6",
+    "text": "t detection for System Requirements enrichment of structured and unstructured data before routing to the OTM core through a secure connection. CCE: Virtual or Physical Machine with 4 Core CPU, 4 GB RAM, 256 GB HDD, 1 GigE Network Analytics & Processing Engine (APE) Interface The APE forms the core of aiSIEM, processing high- volume high-velocity data in real-time, while feeding APE: Virtual or Physical Machine with 32 Cores CPU, 128 GB DRAM, 2 TB NVMe SSD threat intelligence, behavioral anomalies, historical (30K/10K IOPS) context and vulnerability scan results to dynamic threat models running on AI and ML based engines. LTS: 40 TB HDD Long Term Storage (LTS) CCE can be deployed on-premise (ideally close to The LTS compresses, encrypts and stores log data – on- the main network switch) or",
+    "meta": {
+      "source": "Seceon-aiSIEM-Datasheet (1).txt",
+      "chunk_no": 6
+    }
+  },
+  {
+    "id": "doc2_chunk7",
+    "text": "ideally close to The LTS compresses, encrypts and stores log data – on- the main network switch) or in cloud. APE and LTS premise or cloud, for archival and compliance (upto 7 are bundled together and hosted on-premise or in years). Forensic search can be conducted through cloud. simple queries and Boolean operations.Dashboard: Get a summary view of 7 Days Open/Close Status, Top Alerts by Threat Type, Top Users and Hosts with Critical & Major Alerts 349,010,831 Behavioral Analytics:Have a quick curated Events Analyzed understanding of your user behavior - ranging from Abnormal Logins and File Access to potential Insider Threat activity r e and Brute Force attack t 1/20 t a M 2,978,381 t Alerts Analysis: Understand the nature of a h alerts and underlying threat indicators, t Threat Indicato",
+    "meta": {
+      "source": "Seceon-aiSIEM-Datasheet (1).txt",
+      "chunk_no": 7
+    }
+  },
+  {
+    "id": "doc2_chunk8",
+    "text": "ts Analysis: Understand the nature of a h alerts and underlying threat indicators, t Threat Indicators including assets and users impacted. Drill s down further to look at the event or network t Detected r flow attributes (Source IP, Destination IP, e l Event Type, Timestamp, Process Name etc.) A y 1/5000 l n O 7 Threat Hunting: Dive deeper into threat indicators across various sources -network, host, device and ML - and drill down into Critical & the actual event with rich contextual data (Event Type, Source, Host, Destination, User Major Alerts Nameetc) presented in easy-to-read format. MITRE ATT&CK: Get a consolidated view of Tactics and Techniques adopted by adversaries, mapped into sub-techniques and threat indicators - offering granular detailson underlyingevents Compliance Reporting",
+    "meta": {
+      "source": "Seceon-aiSIEM-Datasheet (1).txt",
+      "chunk_no": 8
+    }
+  },
+  {
+    "id": "doc2_chunk9",
+    "text": "techniques and threat indicators - offering granular detailson underlyingevents Compliance Reporting & Audit: Stay current and stay informed with regulatory compliance check and balances all the time -PCI-DSS, HIPAA, NIST, GDPR etc - even as your business grows with users, assets and digital footprint Auto-Remediation: Define specific criteria for auto-remediation based on severity type, confidence level, security alert type and asset category, including action path (Firewall, NAC, EDR) and schedule, causing minimum disruption to business. Provisioning & Administration: Set up Policy Controls, Blacklist/ Whitelist, Application Constructs, Cloud Configuration, Asset Discovery, MFA, Encryption –through unified User Interface info@seceon.com, 238 Littleton Road Suite #206 Westford, sales@sece",
+    "meta": {
+      "source": "Seceon-aiSIEM-Datasheet (1).txt",
+      "chunk_no": 9
+    }
+  },
+  {
+    "id": "doc2_chunk10",
+    "text": "–through unified User Interface info@seceon.com, 238 Littleton Road Suite #206 Westford, sales@seceon.com MA 01886,USA www.seceon.com +1 (978)-923-0040",
+    "meta": {
+      "source": "Seceon-aiSIEM-Datasheet (1).txt",
+      "chunk_no": 10
+    }
+  },
+  {
+    "id": "doc3_chunk1",
+    "text": "Datasheet Seceon aiXDR takes a holistic approach to cyber security by gathering deep insights from endpoints, servers, network Single Pane of Glass devices, applications, IOT and security systems and applying user identity, threat intelligence and vulnerability assessment to establish threat profile, generate threat indicators, raise Rest assured with total essential alerts and offer remediation path – automated or protection against cyber security triaged. In essence, the solution ensures defense in-depth threats, exploits and attacks threat detection and response, relying on EDR, Network across your servers, endpoints Behavior, Advanced Correlation (SIEM), Network Traffic and applications in the Cloud, Analysis, UEBA (ML based) and SOAR for an All-In-One On-Premise, Edge (IIoT & IT-OT) e",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 1
+    }
+  },
+  {
+    "id": "doc3_chunk2",
+    "text": "in the Cloud, Analysis, UEBA (ML based) and SOAR for an All-In-One On-Premise, Edge (IIoT & IT-OT) experience that is organically and seamlessly fused together. and Remote Workplaces. Endpoint Security with agent-based and agentless technology for Windows, macOS and Linux OS Automation with ML & Behavior baselining with applied Machine Learning for AI for Accurate Detection users and entities based on host centric insights (services, processes, file access, telemetry etc) and network flows Data Exfiltration (breach), Insider Threat and DDoS Attack Reap the benefits of automation detection with network traffic pattern analysis through Machine Learning for Exhaustive reporting across several key areas - security, anomaly detection, and Artificial compliance, operations and investigation. Int",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 2
+    }
+  },
+  {
+    "id": "doc3_chunk3",
+    "text": "ey areas - security, anomaly detection, and Artificial compliance, operations and investigation. Intelligence for Dynamic Threat Modeling (DTM) as accurate Rules based policy creation, enforcement and notification decisions are made around threat for appropriate action and governance. indicators and risks are mitigated before they turn into incidents. SIEM Securing Remote Endpoints A DTM Apprehend brute-force attacks T N / on endpoints leading to D ML AI A Compromised Credentials or, B N VPN browsing through covertly aiXDR accessed torrent clients causing malware/webshell infestation, and ultimately protect your valued digital assets. Vulnerability AssessmentUse Cases and Threat Types Addressed by SeceonaiXDR MITRE ATT&CK Modelling Leverage MITRE ATT&CK Tactics, ▪ Cyber Crime Techniques an",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 3
+    }
+  },
+  {
+    "id": "doc3_chunk4",
+    "text": "sed by SeceonaiXDR MITRE ATT&CK Modelling Leverage MITRE ATT&CK Tactics, ▪ Cyber Crime Techniques and Procedures to model actual intrusions and ▪ Insider Threat attacks, focusing on kill chain ▪ Data Breach (Exfiltration) activities such as reconnaissance, ▪ DDoS Attack beaconing, evasion, privilege Remote escalation, lateral movement and WoMrkopblailcee ▪ Web Exploit User exfiltration. ▪ Brute-Force Attack ▪ Vulnerability Exploit Instantaneous Response ▪ IoT-IIoT Security ▪ DNS Protection Activate instant response to governance policy violations ▪ Endpoint Isolation through user defined controls and ▪ Threat Containment initiate automated remediation to ▪ Data Loss Prevention threats with high severity and confidence level, targeted at ▪ Deep Threat Hunting business-critical assets. ▪ Fil",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 4
+    }
+  },
+  {
+    "id": "doc3_chunk5",
+    "text": "igh severity and confidence level, targeted at ▪ Deep Threat Hunting business-critical assets. ▪ File Integrity Monitoring ▪ MITRE ATT&CK TTPs App Servers Active Dir VM Ware Exhaustive Visualization ▪ Policy Enforcement & Reporting L2 Switch (Network, Database, Firewall Internet etc) Monitor your IT assets 24x7 with Laptop/Desktop Router myriads of behavioral attributes, prioritized statistics, performance indicators, drill-down datapoints and consolidated reports – visual and tabular – ensuring rapid Extended Coverage with SeceonaiXDR attack / breach detection, regulatory compliance, threat Amazon/AWS hunting, operational oversight and ➥ CloudWatch, CloudTrail, S3, RDS executive summary. Microsoft Azure Environment ➥ Network Watcher, Azure AD, NSG, Government Cloud, Cloud App Security, M3",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 5
+    }
+  },
+  {
+    "id": "doc3_chunk6",
+    "text": "crosoft Azure Environment ➥ Network Watcher, Azure AD, NSG, Government Cloud, Cloud App Security, M365/O365 CYBERSECURITY SOLUTION FOR ALL Google Cloud 1. Highly Scalable Solution for all types of ➥ StackDriver Flow Logs, Pub/Sub APIs, G Suite organization – Small Medium Business Other Cloud (IaaS / SaaS) to Large Enterprise ➥ Oracle Cloud, Service Now, Slack 2. Hosted On-Prem or Cloud with reduced Endpoints operational complexity for SOC Analysts ➥ Windows, macOS, Linux Desktop 3. Managed SOC / MDR option for MSSPs On-Premise Infrastructure to apply multi-layered cyber security ➥ Servers: Windows, Linux, DNS, DHCP, FTP, solution through a Single Platform SMTP 4. Flexibility to activate built-in options – ➥ Database: Oracle, MS-SQL, MySQL, Postgres Network Traffic Analyzer (IDS), ➥ Other:",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 6
+    }
+  },
+  {
+    "id": "doc3_chunk7",
+    "text": "t-in options – ➥ Database: Oracle, MS-SQL, MySQL, Postgres Network Traffic Analyzer (IDS), ➥ Other: Network based Anomalies, 3rd Party Vulnerability Assessment Scanner and Security Tools, Vulnerability Scanners, IoT-IIoT Netflow Generator Devices, IT-OT SystemsPRODUCT FEATURES aiSIEM aiXDR Automated Threat Detection with Real-time Processing Cyber threats, attacks and compromise detection automated across physical and virtual hosts (On-Premise, Cloud and Hybrid) ✓ ✓ Threat Indicators (IoCs) with underlying evidence, frequency and contextual significance for both internal and external adversaries ✓ ✓ Threats, alerts and events focused on hosts, users and entities (IP Address, Port, DNS, DHCP, Applications etc) ✓ ✓ Dynamic Threat Models with preconfigured, self-adjusting rules sorting out ac",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 7
+    }
+  },
+  {
+    "id": "doc3_chunk8",
+    "text": "Applications etc) ✓ ✓ Dynamic Threat Models with preconfigured, self-adjusting rules sorting out actual \"threats\" among thousands of indicators ✓ ✓ Threat detection across wide spectrum -known vectors/signatures, unknown vectors (Zero-Day) and advanced evasive techniques ✓ ✓ Customized threat detection to capture policy violation and user, host or entity based activity tracking ✓ ✓ Suppress false alarms by flagging and notifying AI engine to adjust Dynamic Threat Model ✓ ✓ Automated and Semi-Automated Remediation Built-in automation to enforce instant remediation, eliminating human intervention and business disruption ✓ ✓ Multi-pronged remediation -policy enforcement, isolating host and blocking user (credential) -through seamless integration with Firewall, NAC and IDS/IPS ✓ ✓ One-click a",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 8
+    }
+  },
+  {
+    "id": "doc3_chunk9",
+    "text": "cking user (credential) -through seamless integration with Firewall, NAC and IDS/IPS ✓ ✓ One-click action to enforce rapid remediation within the context of an alert without the need to create playbooks ✓ ✓ Advanced Correlation with Contextual Enrichment AI with Actionable Intelligence leading to alerts with appropriate severity and confidence level ✓ ✓ Event correlation across various time slices, source and event type ✓ ✓ Contextual enrichment with Threat Intelligence (70+ sources), geo-location, vulnerability scan data and historical information ✓ ✓ Network Behavior Anomaly Detection and Network Traffic Analysis Network protocol analysis with built-in Intrusion Detection System (IDS) ✓ ✓ Detailed network traffic view across the network infrastructure ✓ ✓ Domain Verification, Undesirable",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 9
+    }
+  },
+  {
+    "id": "doc3_chunk10",
+    "text": "Detailed network traffic view across the network infrastructure ✓ ✓ Domain Verification, Undesirable File Hash Detection, Keyword Matching and Information Leakage Detection (e.g Credit cards, PII) ✓ ✓ User Entity Behavior Analytics Leverage Machine Learning algorithms to create models of user, host, application and network behavior ✓ ✓ Profile user activities and capture suspicious behavior with unsupervised and semi-supervised Machine Learning ✓ ✓ Constantly improve ML prediction with historical data ✓ ✓ Visualization, Alerts, Notification and Incident Management Dashboard with unified view of all events, threat indicators and alerts across the protected environment ✓ ✓ Graphical and tabular representation of network flows, events, alerts, trends, activities, asset interactions, applicati",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 10
+    }
+  },
+  {
+    "id": "doc3_chunk11",
+    "text": "r representation of network flows, events, alerts, trends, activities, asset interactions, application traffic and Windows/Linux services ✓ ✓ Comprehensive interactive visual interface to drill down into threats related to affected sources and targets ✓ ✓ Alert notification to SOC Analysts via email and integration through interfaces such as OpenDXL and aiSIEM’s API functions ✓ ✓ REST API based queries into alerts, events, flows and Threat Indicators for 3rd Party Systems ✓ ✓ Integration with Service Desk/ ITSM platforms like Service Now, Jira, BMC Remedy etc for end-to-end Incident Management ✓ ✓ Threat Hunting and MITRE ATT&CK Framework Deeper analysis of Threat Indicators, with the ability to drill down into raw event data and/or network flow attributes ✓ ✓ Custom queries with Query Bui",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 11
+    }
+  },
+  {
+    "id": "doc3_chunk12",
+    "text": "y to drill down into raw event data and/or network flow attributes ✓ ✓ Custom queries with Query Builder or syntax-based commands across a variety of attributes over flexible time periods ✓ ✓ Insights on adversarial tactics and techniques based on MITRE ATT&CK framework directly mapped with threat indicators ✓ ✓ Log Collection, Retention and Forensics Structured and unstructured data collection (agentless) from raw log, syslog, network flows, scan data, security tools etc ✓ ✓ Cloud infrastructure security feeds from Azure, AWS, GCP, Oracle, Azure AD, M365 /O365, G Suite ✓ ✓ Logs and traffic from standardized lightweight *NIX or windows systems in SCADA/ICS environment and IoT devices ✓ ✓ Log Archived optionally upto 7 years in On-prem, 3rd Party or Cloud (Amazon S3) storage ✓ ✓ Logs stored",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 12
+    }
+  },
+  {
+    "id": "doc3_chunk13",
+    "text": "Archived optionally upto 7 years in On-prem, 3rd Party or Cloud (Amazon S3) storage ✓ ✓ Logs stored in raw form with original timestamp and audit data for chain-of-custody, regulatory compliance and forensic needs ✓ ✓ Rapid Forensic analysis with filtered search and standard queries using Boolean operations ✓ ✓ Administration and Provisioning Centralized administration and provisioning with geographically dispersed deployment ✓ ✓ Provisioning for Blacklisting (IP Address, URL, domain, country, application) and Trusted List (devices, domains, entities) ✓ ✓ Auto-discovery of assets for classification, alert prioritization and remediation measures ✓ ✓ On-Portal configuration for Azure, AWS and GCP ✓ ✓ Custom network policies for control, tracking and alerting against violation ✓ ✓ 100+ conne",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 13
+    }
+  },
+  {
+    "id": "doc3_chunk14",
+    "text": "GCP ✓ ✓ Custom network policies for control, tracking and alerting against violation ✓ ✓ 100+ connectors and parsers for event collection across applications, tools and databases ✓ ✓ Data encryption for data at rest and in motion ✓ ✓ Multi-factor user authentication ✓ ✓ Continuous Compliance, Audit and Reporting Security Posture Report with executive dashboard ✓ ✓ Regulatory Compliance Reports focused on NIST, PCI-DSS, HIPAA etc ✓ ✓ Operations Related Reports with IP Flows, Asset Groups, Hosts, Applications etc ✓ ✓ Investigation Oriented (FTP Activity, SMTP Activity, Remediation Report etc) ✓ ✓ On-demand and scheduled reports delivered to users selectively ✓ ✓ De-risking of remediation by tracking and reporting all actions for audit ✓ ✓ Multi-tenancy Multi-tenant by design with logical se",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 14
+    }
+  },
+  {
+    "id": "doc3_chunk15",
+    "text": "racking and reporting all actions for audit ✓ ✓ Multi-tenancy Multi-tenant by design with logical separation of data, analytics, ML and AI rule-set ✓ ✓ Visibility to data limited to users and access privileges within each tenant ✓ ✓ EDR Gain deeper insights into processes, services, executables and files with lightweight EDR agents ✓ Track endpoints (Windows, Linux and macOS) that are online versus offline ✓ Detect malware footprint with advanced correlation of data gathered through pre-built rules running on endpoint agent ✓ Contain threats by isolating affected endpoint, enforcing policy changes or stopping malicious processes ✓ FileIntegrityMonitoring Detect changes to privacy protected files and folders in high-value assets instrumented by any user ✓ Detect changes to OS specific files",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 15
+    }
+  },
+  {
+    "id": "doc3_chunk16",
+    "text": "iles and folders in high-value assets instrumented by any user ✓ Detect changes to OS specific files instrumented by any user ✓ Detect various operations on files -Create, Delete and Update ✓ Contact Us : info@seceon.com, sales@seceon.com | P: +1 (978)-923-0040 | www.seceon.com",
+    "meta": {
+      "source": "Seceon-aiXDR-Datasheet (1).txt",
+      "chunk_no": 16
+    }
+  }
+]
