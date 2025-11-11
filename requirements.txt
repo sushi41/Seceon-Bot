@@ -3,3 +3,10 @@ docx2txt
 pandas
 tqdm
 fitz 
+faiss-cpu google-generativeai numpy pandas tqdm
+chromadb
+python-dotenv
+numpy pandas tqdm
+sentence-transformers 
+streamlit-chat
+flask 
